@@ -1,6 +1,6 @@
 const prefix = `archer:${self.registration.scope}:`
-const name = prefix + '17a91f4e67bec903'
-const files = new Set(["archive-Cie1xXRn.js","dm-sans-extra-wght-normal-DajbPUxc.woff2","dm-sans-latin-ext-wght-normal-CHYKTauU.woff2","dm-sans-latin-wght-normal-B-1ZcOuy.woff2","index-B1Qeuugt.js","index-CybajrWr.css","index.html","licenses.txt","manifest.webmanifest","mark.svg","source-serif-4-cyrillic-ext-wght-normal-DTSB1ANi.woff2","source-serif-4-cyrillic-wght-normal-D1hemxfx.woff2","source-serif-4-extra-wght-normal-pz0L8T_v.woff2","source-serif-4-greek-wght-normal-COp0qtbD.woff2","source-serif-4-latin-ext-wght-normal-DKJ-im7e.woff2","source-serif-4-latin-wght-normal-BbGkfEy-.woff2","source-serif-4-vietnamese-wght-normal-D1LMS7JB.woff2"].map(file => new URL(file, self.registration.scope).href))
+const name = prefix + '80ddf76e825a2c59'
+const files = new Set(["archive-DwG2gBx5.js","dm-sans-extra-wght-normal-DajbPUxc.woff2","dm-sans-latin-ext-wght-normal-CHYKTauU.woff2","dm-sans-latin-wght-normal-B-1ZcOuy.woff2","index-BG73AFuJ.js","index-CWqo7MRK.css","index.html","licenses.txt","manifest.webmanifest","mark.svg","source-serif-4-cyrillic-ext-wght-normal-DTSB1ANi.woff2","source-serif-4-cyrillic-wght-normal-D1hemxfx.woff2","source-serif-4-extra-wght-normal-pz0L8T_v.woff2","source-serif-4-greek-wght-normal-COp0qtbD.woff2","source-serif-4-latin-ext-wght-normal-DKJ-im7e.woff2","source-serif-4-latin-wght-normal-BbGkfEy-.woff2","source-serif-4-vietnamese-wght-normal-D1LMS7JB.woff2"].map(file => new URL(file, self.registration.scope).href))
 const index = new URL('index.html', self.registration.scope).href
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(name).then(cache => cache.addAll([...files].map(url =>
